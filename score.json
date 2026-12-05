@@ -1,20 +1,23 @@
 {
- "asOf": "2026-11-28 03:23 UTC",
+ "asOf": "2026-12-05 02:57 UTC",
  "latest": {
   "n": 11,
   "buyTouched": 9,
-  "roundTrip": 2,
+  "roundTrip": 5,
   "sameDay": 0,
-  "expiry": "2026-11-27",
+  "expiry": "2026-12-04",
   "roundTripNames": [
-   "AMD",
-   "AVGO"
+   "AMAT",
+   "APP",
+   "BE",
+   "PLTR",
+   "TSLA"
   ],
   "buyNames": [
    "AMAT",
-   "AMD",
-   "AVGO",
-   "MU",
+   "APP",
+   "BE",
+   "GOOGL",
    "NVDA",
    "PLTR",
    "QQQ",
@@ -23,6 +26,20 @@
   ]
  },
  "weeks": [
+  {
+   "n": 11,
+   "buyTouched": 9,
+   "roundTrip": 5,
+   "sameDay": 0,
+   "expiry": "2026-12-04",
+   "roundTripNames": [
+    "AMAT",
+    "APP",
+    "BE",
+    "PLTR",
+    "TSLA"
+   ]
+  },
   {
    "n": 11,
    "buyTouched": 9,
@@ -85,23 +102,23 @@
   }
  ],
  "total": {
-  "n": 60,
-  "buyTouched": 44,
-  "roundTrip": 9,
+  "n": 71,
+  "buyTouched": 53,
+  "roundTrip": 14,
   "sameDay": 0,
-  "weeks": 6
+  "weeks": 7
  },
  "bySignal": {
   "NEUTRAL": {
-   "n": 50,
-   "buyTouched": 35,
-   "roundTrip": 5,
+   "n": 59,
+   "buyTouched": 43,
+   "roundTrip": 9,
    "sameDay": 0
   },
   "OPPOSING": {
-   "n": 10,
-   "buyTouched": 9,
-   "roundTrip": 4,
+   "n": 12,
+   "buyTouched": 10,
+   "roundTrip": 5,
    "sameDay": 0
   }
  }
