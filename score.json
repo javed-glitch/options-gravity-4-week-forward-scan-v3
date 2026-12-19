@@ -1,31 +1,28 @@
 {
- "asOf": "2026-12-12 11:17 UTC",
+ "asOf": "2026-12-19 00:45 UTC",
  "latest": {
   "n": 11,
-  "buyTouched": 10,
-  "roundTrip": 4,
+  "buyTouched": 4,
+  "roundTrip": 0,
   "sameDay": 0,
-  "expiry": "2026-12-11",
-  "roundTripNames": [
-   "APP",
-   "BE",
-   "PLTR",
-   "TSLA"
-  ],
+  "expiry": "2026-12-18",
+  "roundTripNames": [],
   "buyNames": [
    "AMAT",
-   "APP",
-   "AVGO",
-   "BE",
-   "GOOGL",
    "NVDA",
-   "PLTR",
    "SPY",
-   "TSLA",
-   "ZETA"
+   "TSLA"
   ]
  },
  "weeks": [
+  {
+   "n": 11,
+   "buyTouched": 4,
+   "roundTrip": 0,
+   "sameDay": 0,
+   "expiry": "2026-12-18",
+   "roundTripNames": []
+  },
   {
    "n": 11,
    "buyTouched": 10,
@@ -115,22 +112,22 @@
   }
  ],
  "total": {
-  "n": 82,
-  "buyTouched": 63,
+  "n": 93,
+  "buyTouched": 67,
   "roundTrip": 18,
   "sameDay": 0,
-  "weeks": 8
+  "weeks": 9
  },
  "bySignal": {
   "NEUTRAL": {
-   "n": 65,
-   "buyTouched": 48,
+   "n": 72,
+   "buyTouched": 51,
    "roundTrip": 12,
    "sameDay": 0
   },
   "OPPOSING": {
-   "n": 17,
-   "buyTouched": 15,
+   "n": 21,
+   "buyTouched": 16,
    "roundTrip": 6,
    "sameDay": 0
   }
