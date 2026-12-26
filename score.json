@@ -1,20 +1,38 @@
 {
- "asOf": "2026-12-19 00:45 UTC",
+ "asOf": "2026-12-26 01:26 UTC",
  "latest": {
   "n": 11,
-  "buyTouched": 4,
-  "roundTrip": 0,
+  "buyTouched": 6,
+  "roundTrip": 3,
   "sameDay": 0,
-  "expiry": "2026-12-18",
-  "roundTripNames": [],
+  "expiry": "2026-12-24",
+  "roundTripNames": [
+   "QQQ",
+   "SPY",
+   "ZETA"
+  ],
   "buyNames": [
    "AMAT",
    "NVDA",
+   "QQQ",
    "SPY",
-   "TSLA"
+   "TSLA",
+   "ZETA"
   ]
  },
  "weeks": [
+  {
+   "n": 11,
+   "buyTouched": 6,
+   "roundTrip": 3,
+   "sameDay": 0,
+   "expiry": "2026-12-24",
+   "roundTripNames": [
+    "QQQ",
+    "SPY",
+    "ZETA"
+   ]
+  },
   {
    "n": 11,
    "buyTouched": 4,
@@ -112,21 +130,27 @@
   }
  ],
  "total": {
-  "n": 93,
-  "buyTouched": 67,
-  "roundTrip": 18,
+  "n": 104,
+  "buyTouched": 73,
+  "roundTrip": 21,
   "sameDay": 0,
-  "weeks": 9
+  "weeks": 10
  },
  "bySignal": {
+  "SUPPORTIVE": {
+   "n": 1,
+   "buyTouched": 1,
+   "roundTrip": 1,
+   "sameDay": 0
+  },
   "NEUTRAL": {
-   "n": 72,
-   "buyTouched": 51,
-   "roundTrip": 12,
+   "n": 80,
+   "buyTouched": 56,
+   "roundTrip": 14,
    "sameDay": 0
   },
   "OPPOSING": {
-   "n": 21,
+   "n": 23,
    "buyTouched": 16,
    "roundTrip": 6,
    "sameDay": 0
